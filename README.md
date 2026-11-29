@@ -9,12 +9,14 @@
 | [0125-valid-palindrome](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0344-reverse-string) |
+| [0412-fizz-buzz](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0412-fizz-buzz) |
 | [0459-repeated-substring-pattern](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0459-repeated-substring-pattern) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0412-fizz-buzz) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Array
@@ -82,6 +84,7 @@
 | [0066-plus-one](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0204-count-primes) |
+| [0412-fizz-buzz](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0507-perfect-number) |
 | [0738-monotone-increasing-digits](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0738-monotone-increasing-digits) |
 | [0812-largest-triangle-area](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0812-largest-triangle-area) |
