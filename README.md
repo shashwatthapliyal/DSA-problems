@@ -24,6 +24,7 @@
 | ------- |
 | [0015-3sum](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0015-3sum) |
 | [0066-plus-one](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0078-subsets) |
 | [0204-count-primes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0204-count-primes) |
 | [0274-h-index](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0274-h-index) |
 | [0704-binary-search](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0704-binary-search) |
@@ -164,4 +165,12 @@
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0459-repeated-substring-pattern) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
