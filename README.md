@@ -27,6 +27,7 @@
 | [0078-subsets](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0078-subsets) |
 | [0204-count-primes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0204-count-primes) |
 | [0274-h-index](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0274-h-index) |
+| [0494-target-sum](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0494-target-sum) |
 | [0704-binary-search](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0724-find-pivot-index) |
 | [0812-largest-triangle-area](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0812-largest-triangle-area) |
@@ -149,6 +150,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0005-longest-palindromic-substring) |
+| [0494-target-sum](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0494-target-sum) |
 ## Manacher
 |  |
 | ------- |
@@ -169,8 +171,17 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0078-subsets) |
+| [0494-target-sum](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0494-target-sum) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0078-subsets) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
