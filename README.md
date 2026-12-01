@@ -51,6 +51,7 @@
 |  |
 | ------- |
 | [0704-binary-search](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0704-binary-search) |
+| [1201-ugly-number-iii](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2226-maximum-candies-allocated-to-k-children) |
 ## Sorting
@@ -92,6 +93,7 @@
 | [0738-monotone-increasing-digits](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0738-monotone-increasing-digits) |
 | [0812-largest-triangle-area](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1201-ugly-number-iii) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -131,6 +133,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0204-count-primes) |
+| [1201-ugly-number-iii](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1201-ugly-number-iii) |
 ## Primality Test
 |  |
 | ------- |
@@ -190,4 +193,24 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1143-longest-common-subsequence) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
