@@ -11,6 +11,7 @@
 | [0344-reverse-string](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0412-fizz-buzz) |
 | [0459-repeated-substring-pattern](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0459-repeated-substring-pattern) |
+| [1143-longest-common-subsequence](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1143-longest-common-subsequence) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Simulation
@@ -151,6 +152,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0005-longest-palindromic-substring) |
 | [0494-target-sum](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0494-target-sum) |
+| [1143-longest-common-subsequence](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1143-longest-common-subsequence) |
 ## Manacher
 |  |
 | ------- |
@@ -184,4 +186,8 @@
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0494-target-sum) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
