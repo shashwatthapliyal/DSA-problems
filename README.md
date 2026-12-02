@@ -11,6 +11,7 @@
 | [0344-reverse-string](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0412-fizz-buzz) |
 | [0459-repeated-substring-pattern](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0459-repeated-substring-pattern) |
+| [0474-ones-and-zeroes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0474-ones-and-zeroes) |
 | [1143-longest-common-subsequence](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1143-longest-common-subsequence) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -28,6 +29,7 @@
 | [0078-subsets](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0078-subsets) |
 | [0204-count-primes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0204-count-primes) |
 | [0274-h-index](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0274-h-index) |
+| [0474-ones-and-zeroes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0494-target-sum) |
 | [0704-binary-search](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0724-find-pivot-index) |
@@ -154,6 +156,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0005-longest-palindromic-substring) |
+| [0474-ones-and-zeroes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0494-target-sum) |
 | [1143-longest-common-subsequence](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1143-longest-common-subsequence) |
 ## Manacher
@@ -184,10 +187,12 @@
 ## Knapsack Problem
 |  |
 | ------- |
+| [0474-ones-and-zeroes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
 | ------- |
+| [0474-ones-and-zeroes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0494-target-sum) |
 ## Longest Common Subsequence
 |  |
