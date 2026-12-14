@@ -34,6 +34,7 @@
 | [0704-binary-search](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0724-find-pivot-index) |
 | [0812-largest-triangle-area](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0812-largest-triangle-area) |
+| [0994-rotting-oranges](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0994-rotting-oranges) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1854-maximum-population-year](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1854-maximum-population-year) |
@@ -222,4 +223,12 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1201-ugly-number-iii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0994-rotting-oranges) |
+## Matrix
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
