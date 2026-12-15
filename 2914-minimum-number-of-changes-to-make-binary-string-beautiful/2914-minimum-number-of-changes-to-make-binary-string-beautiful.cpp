@@ -3,22 +3,22 @@ public:
     int minChanges(string s) {
         int n = s.size();
 
+        int changes = 0, cnt = 0;
         char ch = s[0];
-        int cnt = 0, changes = 0;
 
         for (int i = 0; i < n; i++) {
-            if (s[i] == ch) {
+            if (s[i] == ch){
                 cnt++;
                 continue;
-            } 
-                if (cnt % 2 == 0) {
-                    cnt = 1;
-                } else {
-                    changes += 1;
-                    cnt = 0;
-                }
-            
-            ch = s[i];
+            }
+            if(cnt%2==0){
+                cnt=1;
+            }
+            else{
+                changes++;
+                cnt=0;
+            }
+            ch=s[i];
         }
         return changes;
     }
