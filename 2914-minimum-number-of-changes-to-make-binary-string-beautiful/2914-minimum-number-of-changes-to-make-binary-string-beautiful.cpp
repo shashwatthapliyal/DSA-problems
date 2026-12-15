@@ -10,14 +10,14 @@ public:
             if (s[i] == ch) {
                 cnt++;
                 continue;
-            } else {
+            } 
                 if (cnt % 2 == 0) {
                     cnt = 1;
                 } else {
                     changes += 1;
                     cnt = 0;
                 }
-            }
+            
             ch = s[i];
         }
         return changes;
