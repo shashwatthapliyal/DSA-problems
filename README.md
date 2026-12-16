@@ -28,6 +28,7 @@
 | [0015-3sum](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0015-3sum) |
 | [0066-plus-one](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0078-subsets) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0204-count-primes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0204-count-primes) |
 | [0274-h-index](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0274-h-index) |
 | [0474-ones-and-zeroes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0474-ones-and-zeroes) |
@@ -165,6 +166,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0005-longest-palindromic-substring) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0474-ones-and-zeroes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0494-target-sum) |
 | [1143-longest-common-subsequence](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1143-longest-common-subsequence) |
