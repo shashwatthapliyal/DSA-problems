@@ -88,6 +88,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0841-keys-and-rooms](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0841-keys-and-rooms) |
 | [1992-find-all-groups-of-farmland](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1992-find-all-groups-of-farmland) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Math
@@ -229,6 +230,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0841-keys-and-rooms](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0994-rotting-oranges) |
 | [1992-find-all-groups-of-farmland](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
@@ -236,4 +238,8 @@
 | ------- |
 | [0994-rotting-oranges](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0994-rotting-oranges) |
 | [1992-find-all-groups-of-farmland](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1992-find-all-groups-of-farmland) |
+## Graph Theory
+|  |
+| ------- |
+| [0841-keys-and-rooms](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0841-keys-and-rooms) |
 <!---LeetCode Topics End-->
