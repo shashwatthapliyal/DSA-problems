@@ -9,6 +9,7 @@
 | [0125-valid-palindrome](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0344-reverse-string) |
+| [0389-find-the-difference](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0412-fizz-buzz) |
 | [0459-repeated-substring-pattern](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0459-repeated-substring-pattern) |
 | [0474-ones-and-zeroes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0474-ones-and-zeroes) |
@@ -67,6 +68,7 @@
 | [0015-3sum](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0015-3sum) |
 | [0242-valid-anagram](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0242-valid-anagram) |
 | [0274-h-index](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0274-h-index) |
+| [0389-find-the-difference](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0389-find-the-difference) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -81,6 +83,7 @@
 | ------- |
 | [0202-happy-number](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0242-valid-anagram) |
+| [0389-find-the-difference](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0389-find-the-difference) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Tree
 |  |
@@ -195,6 +198,7 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0078-subsets) |
+| [0389-find-the-difference](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0389-find-the-difference) |
 ## Knapsack Problem
 |  |
 | ------- |
