@@ -34,6 +34,7 @@
 | [0274-h-index](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0274-h-index) |
 | [0474-ones-and-zeroes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0494-target-sum) |
+| [0605-can-place-flowers](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0724-find-pivot-index) |
 | [0812-largest-triangle-area](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0812-largest-triangle-area) |
@@ -75,6 +76,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0605-can-place-flowers](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0605-can-place-flowers) |
 | [0738-monotone-increasing-digits](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0738-monotone-increasing-digits) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
