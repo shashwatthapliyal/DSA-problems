@@ -14,6 +14,7 @@
 | [0459-repeated-substring-pattern](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0459-repeated-substring-pattern) |
 | [0474-ones-and-zeroes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0474-ones-and-zeroes) |
 | [1143-longest-common-subsequence](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1143-longest-common-subsequence) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -42,6 +43,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1854-maximum-population-year](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1854-maximum-population-year) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -56,6 +58,7 @@
 | [0202-happy-number](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0344-reverse-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Binary Search
 |  |
 | ------- |
