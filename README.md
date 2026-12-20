@@ -45,6 +45,7 @@
 | [1854-maximum-population-year](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1854-maximum-population-year) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1992-find-all-groups-of-farmland) |
+| [2104-sum-of-subarray-ranges](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -253,4 +254,12 @@
 |  |
 | ------- |
 | [0841-keys-and-rooms](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0841-keys-and-rooms) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
