@@ -22,6 +22,7 @@
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0412-fizz-buzz) |
+| [0495-teemo-attacking](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0495-teemo-attacking) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Array
@@ -35,6 +36,7 @@
 | [0274-h-index](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0274-h-index) |
 | [0474-ones-and-zeroes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0494-target-sum) |
+| [0495-teemo-attacking](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0495-teemo-attacking) |
 | [0605-can-place-flowers](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0724-find-pivot-index) |
