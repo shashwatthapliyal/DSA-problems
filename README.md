@@ -18,6 +18,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3894-traffic-signal-color](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -25,6 +26,7 @@
 | [0495-teemo-attacking](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0495-teemo-attacking) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -118,6 +120,7 @@
 | [1201-ugly-number-iii](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1201-ugly-number-iii) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3894-traffic-signal-color) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
