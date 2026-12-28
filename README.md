@@ -54,6 +54,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3982-sum-of-integers-with-maximum-digit-range](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 ## Two Pointers
 |  |
 | ------- |
@@ -121,6 +122,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3894-traffic-signal-color](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3894-traffic-signal-color) |
+| [3982-sum-of-integers-with-maximum-digit-range](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
