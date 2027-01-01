@@ -68,6 +68,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0704-binary-search) |
 | [1201-ugly-number-iii](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -269,4 +270,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2104-sum-of-subarray-ranges) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
