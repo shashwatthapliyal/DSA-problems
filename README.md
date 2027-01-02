@@ -14,6 +14,7 @@
 | [0459-repeated-substring-pattern](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0459-repeated-substring-pattern) |
 | [0474-ones-and-zeroes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0474-ones-and-zeroes) |
 | [1143-longest-common-subsequence](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1143-longest-common-subsequence) |
+| [1796-second-largest-digit-in-a-string](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/shashwatthapliyal/DSA-problems/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -96,6 +97,7 @@
 | [0202-happy-number](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/shashwatthapliyal/DSA-problems/tree/master/0389-find-the-difference) |
+| [1796-second-largest-digit-in-a-string](https://github.com/shashwatthapliyal/DSA-problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shashwatthapliyal/DSA-problems/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Tree
 |  |
