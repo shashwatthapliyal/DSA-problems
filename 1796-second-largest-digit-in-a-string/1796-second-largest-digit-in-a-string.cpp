@@ -9,8 +9,8 @@ public:
                 if (it - '0' > largest) {
                     slargest = largest;
                     largest = it - '0';
-                }
-                else if(it-'0'<largest && it-'0'>slargest) slargest=it-'0';
+                } else if (it - '0' < largest && it - '0' > slargest)
+                    slargest = it - '0';
             }
         }
         return slargest;
